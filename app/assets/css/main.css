@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "Neue Haas Grotesk";
+  src: url("/fonts/NHaasGroteskTXPro-65Md.ttf");
+}
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("/fonts/Helvetica-Bold.ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-weight: normal;
+}
