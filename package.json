@@ -10,7 +10,10 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.15",
     "nuxt": "^4.2.1",
+    "nuxt-viewport": "^2.3.1",
     "vue": "^3.5.25",
     "vue-router": "^4.6.3"
   },
